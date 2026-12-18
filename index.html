@@ -68,7 +68,7 @@ a{color:inherit}[hidden]{display:none!important}
 </style>
 <div class="wrap">
 <a class="logo" href="#top" aria-label="Ghoroaa home"><img src="img/logo.webp" width="300" height="246" alt="Ghoroaa, home sweet home, authentic cuisine"></a>
-<nav aria-label="Sections"><a href="#menu" data-bn="মেনু">Menu</a><a href="#photos" data-bn="ছবি">Photos</a><a href="#story" data-bn="আমাদের গল্প">Our story</a><a href="#visit" data-bn="ঠিকানা">Visit</a></nav>
+<nav aria-label="Sections"><a href="#menu" data-bn="মেনু">Menu</a><a href="#photos" data-bn="ছবি">Photos</a><a href="#story" data-bn="আমাদের গল্প">Our story</a><a href="#games" data-bn="গেমস">Games</a><a href="#visit" data-bn="ঠিকানা">Visit</a></nav>
 <button class="lang" id="lang" type="button" lang="bn" aria-label="বাংলায় দেখুন">বাংলা</button>
 <a class="btn fill" href="tel:+14166948720" data-bn="কল করুন">Call 416-694-8720</a>
 </div>
@@ -95,7 +95,7 @@ a{color:inherit}[hidden]{display:none!important}
 <div>
 <h1><span data-bn="নতুন কিছু চেখে দেখুন। বাংলাদেশের স্বাদ নিন।">Try something new. Taste Bangladesh.</span><small data-bn="শুধু ঘরোয়াতে।">Only at Ghoroaa.</small></h1>
 <p class="lede" data-bn="২০০৪ সাল থেকে টরন্টোর বাংলা টাউনে ঘরের রান্না। গলির নাস্তা, ভর্তা, মাছের তরকারি, কাচ্চি আর খিচুড়ি, সবই হালাল, সবই আম্মুর হাতের মতো।">Home sweet home cooking in Toronto's Bangla Town since 2004. Street snacks, bhortas, fish curries, kacchi and khichuri, all halal and all made the way Ammu makes it.</p>
-<div class="ctas"><a class="btn fill" href="#menu" data-bn="মেনু দেখুন">See the menu</a><a class="btn" href="https://www.ubereats.com/ca/store/ghoroaa-danforth/uFXA3_-HUBuUZzwIpcaZVg" data-bn="Uber Eats-এ অর্ডার">Order on Uber Eats</a><a class="btn" href="https://www.doordash.com/store/ghoroaa-restaurant-east-york-51636953/" data-bn="DoorDash-এ অর্ডার">Order on DoorDash</a></div>
+<div class="ctas"><a class="btn fill" href="#menu" data-bn="মেনু দেখুন">See the menu</a><a class="btn" href="https://games.ghoroaa.ca/" data-bn="ঘরোয়া গেমস খেলুন">Play Ghoroaa Games</a><a class="btn" href="https://www.ubereats.com/ca/store/ghoroaa-danforth/uFXA3_-HUBuUZzwIpcaZVg" data-bn="Uber Eats-এ অর্ডার">Order on Uber Eats</a><a class="btn" href="https://www.doordash.com/store/ghoroaa-restaurant-east-york-51636953/" data-bn="DoorDash-এ অর্ডার">Order on DoorDash</a></div>
 <div class="facts">
 <div><b data-bn="প্রতিদিন খোলা">Open daily</b><span data-bn="সকাল ১০:৩০ থেকে রাত ১২:৩০">10:30 a.m. to 12:30 a.m.</span></div>
 <div><b data-bn="হালাল">Halal</b><span data-bn="বসে খান বা নিয়ে যান">Dine in or take out</span></div>
@@ -204,6 +204,24 @@ a{color:inherit}[hidden]{display:none!important}
 </div>
 </section>
 
+<section class="band games-feature" id="games">
+<style>
+.games-feature{background:var(--paper);border-bottom:3px solid var(--ink)}
+.games-feature .game-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(24px,5vw,72px);align-items:center;border:3px solid var(--ink);border-radius:24px;padding:clamp(20px,4vw,48px);box-shadow:8px 8px 0 var(--ink)}
+.games-feature img{display:block;width:min(100%,245px);height:auto;justify-self:center}
+.games-feature .eyebrow{font:700 14px/1.4 Arimo,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;margin:0 0 10px}
+.games-feature p:not(.eyebrow){max-width:38em;margin:14px 0 20px}
+@media(max-width:700px){.games-feature .game-card{grid-template-columns:minmax(0,1fr)}.games-feature img{width:min(48%,170px)}.games-feature .btn{white-space:normal;text-align:center}}
+</style>
+<div class="wrap"><div class="game-card">
+<img src="img/sticker.webp" width="860" height="860" alt="Ghoroaa home sweet home authentic cuisine badge" loading="lazy">
+<div><p class="eyebrow" data-bn="ঘরোয়া কালেকশন">The Ghoroaa collection</p>
+<h2 data-bn="ঘরোয়া গেমস">Ghoroaa Games</h2>
+<p data-bn="খাওয়া শেষ। আড্ডা শেষ না। বন্ধুদের সঙ্গে বাড়ি বাড়ি আর শেষ দাওয়াত খেলুন। ঘরোয়ায় শুরু করুন, যেখানেই থাকুন খেলা চালিয়ে যান।">The plates may be empty. The family still has opinions. Play Bari Bari and The Last Dawat with friends. Start at Ghoroaa and continue anywhere.</p>
+<a class="btn fill" href="https://games.ghoroaa.ca/" data-bn="গেমস দেখুন">Explore Ghoroaa Games</a></div>
+</div></div>
+</section>
+
 <section class="band visit" id="visit">
 <style>
 .locs{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:clamp(24px,3vw,40px);align-items:center}
@@ -251,7 +269,7 @@ a{color:inherit}[hidden]{display:none!important}
 .foot small{font-size:13px;color:#cfccc5;font-weight:400}
 </style>
 <div class="wrap">
-<div class="line"><span>Ghoroaa</span><span aria-hidden="true">•</span><span>2994 Danforth Avenue</span><span aria-hidden="true">•</span><a href="tel:+14166948720">416-694-8720</a><span aria-hidden="true">•</span><span>ghoroaa.ca</span><span aria-hidden="true">•</span><a href="https://www.instagram.com/ghoroaaeats/">@ghoroaaeats</a></div>
+<div class="line"><span>Ghoroaa</span><span aria-hidden="true">•</span><span>2994 Danforth Avenue</span><span aria-hidden="true">•</span><a href="tel:+14166948720">416-694-8720</a><span aria-hidden="true">•</span><span>ghoroaa.ca</span><span aria-hidden="true">•</span><a href="https://games.ghoroaa.ca/">Ghoroaa Games</a><span aria-hidden="true">•</span><a href="https://www.instagram.com/ghoroaaeats/">@ghoroaaeats</a></div>
 <div class="soc"><a href="https://www.instagram.com/ghoroaaeats/">Instagram</a><a href="https://www.tiktok.com/@ghoroaaeats">TikTok</a><a href="https://www.facebook.com/GhoroaaRestaurant">Facebook</a><small>© 2026 Ghoroaa Restaurant Inc.</small></div>
 </div>
 </footer>
