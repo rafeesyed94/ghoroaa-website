@@ -18,7 +18,10 @@
   <a class="skip-link" href="#main">Skip to learning</a>
   <header class="masthead">
     <a class="brand" href="/" aria-label="Ghoroaa home"><img src="../img/logo.webp" width="300" height="246" alt="Ghoroaa, home sweet home, authentic cuisine"></a>
-    <a class="back-link" href="/"><span aria-hidden="true">←</span> Back to Ghoroaa</a>
+    <div class="mast-actions">
+      <button class="language-button" type="button" id="language-toggle" aria-label="Switch page language to Bangla">বাংলা</button>
+      <a class="back-link" href="/"><span aria-hidden="true">←</span> Back to Ghoroaa</a>
+    </div>
   </header>
 
   <main id="main">
@@ -63,7 +66,7 @@
         <button type="button" class="filter-button" data-filter="neighbours" aria-pressed="false">Neighbours</button>
       </div>
       <div class="lesson-grid" id="lesson-grid">
-        <article class="lesson-card" data-topic="belief">
+        <article class="lesson-card" data-topic="belief" data-lesson-id="allah">
           <div class="lesson-top"><span class="lesson-number">01</span><span class="lesson-tag">A belief</span></div>
           <h3>Who is Allah?</h3>
           <p class="lesson-summary" data-young="Muslims believe there is one God. Allah is the Arabic word Muslims use for God." data-older="Muslims believe in one God, called Allah in Arabic. Arabic-speaking Christians also use the word Allah." data-grown="Muslims believe in one God. Allah is the Arabic word for God, and Arabic-speaking Christians also use this word. Muslims understand God through Islamic teachings.">Muslims believe there is one God. Allah is the Arabic word Muslims use for God.</p>
@@ -74,7 +77,7 @@
           </div></details>
         </article>
 
-        <article class="lesson-card" data-topic="belief">
+        <article class="lesson-card" data-topic="belief" data-lesson-id="quran">
           <div class="lesson-top"><span class="lesson-number">02</span><span class="lesson-tag">A book</span></div>
           <h3>The Qur'an</h3>
           <p class="lesson-summary" data-young="Muslims read and listen to the Qur'an. They believe it is a message from God." data-older="Muslims believe the Qur'an is God's message revealed to Prophet Muhammad. It was revealed in Arabic." data-grown="Muslims believe the Qur'an is God's message revealed to Prophet Muhammad in Arabic. Translations share meanings; Muslims distinguish a translation from the Arabic Qur'an.">Muslims read and listen to the Qur'an. They believe it is a message from God.</p>
@@ -85,7 +88,7 @@
           </div></details>
         </article>
 
-        <article class="lesson-card" data-topic="belief">
+        <article class="lesson-card" data-topic="belief" data-lesson-id="prophets">
           <div class="lesson-top"><span class="lesson-number">03</span><span class="lesson-tag">People in Islam</span></div>
           <h3>Prophets and stories</h3>
           <p class="lesson-summary" data-young="Muslims respect many prophets. Muslims honour Jesus and Mary too." data-older="Muslims honour prophets including Ibrahim, Musa, and Isa. Isa is the Arabic name for Jesus." data-grown="Islam honours many prophets, including Ibrahim (Abraham), Musa (Moses), and Isa (Jesus), and honours Maryam (Mary). Muslims and Christians have different beliefs about Jesus.">Muslims respect many prophets. Muslims honour Jesus and Mary too.</p>
@@ -96,7 +99,7 @@
           </div></details>
         </article>
 
-        <article class="lesson-card" data-topic="practice">
+        <article class="lesson-card" data-topic="practice" data-lesson-id="pillars">
           <div class="lesson-top"><span class="lesson-number">04</span><span class="lesson-tag">Five pillars</span></div>
           <h3>Five important practices</h3>
           <p class="lesson-summary" data-young="Five Pillars are five important parts of Muslim life. Tap to meet them." data-older="The Five Pillars are key acts of worship and commitment in Islam. Learn what each one means." data-grown="The Five Pillars are Shahadah, Salah, Zakat, Sawm, and Hajj. Their practice depends on ability and circumstance.">Five Pillars are five important parts of Muslim life. Tap to meet them.</p>
@@ -113,7 +116,7 @@
           </div></details>
         </article>
 
-        <article class="lesson-card" data-topic="practice">
+        <article class="lesson-card" data-topic="practice" data-lesson-id="salah">
           <div class="lesson-top"><span class="lesson-number">05</span><span class="lesson-tag">A daily practice</span></div>
           <h3>Salah: prayer</h3>
           <p class="lesson-summary" data-young="Many Muslims pray five times each day. Prayer helps them pause and remember God." data-older="Muslims pray Salah five times a day. Before prayer, many do wudu, a careful washing." data-grown="Salah is the five daily ritual prayers. Wudu is a form of washing before prayer; details can vary among Muslim communities.">Many Muslims pray five times each day. Prayer helps them pause and remember God.</p>
@@ -124,8 +127,19 @@
           </div></details>
         </article>
 
-        <article class="lesson-card" data-topic="ramadan">
-          <div class="lesson-top"><span class="lesson-number">06</span><span class="lesson-tag">Ramadan</span></div>
+        <article class="lesson-card" data-topic="practice" data-lesson-id="wudu">
+          <div class="lesson-top"><span class="lesson-number">06</span><span class="lesson-tag">Getting ready</span></div>
+          <h3>Wudu: getting ready for prayer</h3>
+          <p class="lesson-summary" data-young="Many Muslims wash before Salah. This washing is called wudu." data-older="Wudu is washing before Salah. The Qur'an names washing the face and arms, wiping the head, and washing the feet." data-grown="Wudu is a form of purification before Salah. Qur'an 5:6 names the face, arms to the elbows, head, and feet to the ankles; schools differ on details and order.">Many Muslims wash before Salah. This washing is called wudu.</p>
+          <details><summary>Open this lesson</summary><div class="lesson-detail">
+            <p>Wudu is washing before prayer. A common teaching sequence names the face, arms, head, and feet. The full practice has more details and can be taught differently in different Muslim communities.</p>
+            <div class="think-box"><strong>Try it:</strong> Put the four actions in the order named in the Qur'an. Do not use water for the game.</div>
+            <p class="source-line">Explore: <a href="https://quran.com/5/6" target="_blank" rel="noopener noreferrer">Qur'an 5:6</a></p>
+          </div></details>
+        </article>
+
+        <article class="lesson-card" data-topic="ramadan" data-lesson-id="ramadan">
+          <div class="lesson-top"><span class="lesson-number">07</span><span class="lesson-tag">Ramadan</span></div>
           <h3>More than a meal</h3>
           <p class="lesson-summary" data-young="Ramadan is a special month. Many Muslims fast, pray, share, and help." data-older="Ramadan is the ninth month of the Islamic lunar calendar. Fasting is one part of a month of worship and care." data-grown="Ramadan is the ninth month of the Islamic lunar calendar. Fasting is one part of a month centred on worship, Qur'an, generosity, and self-discipline.">Ramadan is a special month. Many Muslims fast, pray, share, and help.</p>
           <details><summary>Open this lesson</summary><div class="lesson-detail">
@@ -135,8 +149,8 @@
           </div></details>
         </article>
 
-        <article class="lesson-card" data-topic="ramadan">
-          <div class="lesson-top"><span class="lesson-number">07</span><span class="lesson-tag">A gentle reminder</span></div>
+        <article class="lesson-card" data-topic="ramadan" data-lesson-id="fasting">
+          <div class="lesson-top"><span class="lesson-number">08</span><span class="lesson-tag">A gentle reminder</span></div>
           <h3>Who fasts?</h3>
           <p class="lesson-summary" data-young="Little children do not need to fast. Health and kindness come first." data-older="Children do not have to fast before puberty. People may also be excused for health or other reasons." data-grown="Children before puberty are not required to fast. Islam has exemptions, including illness and travel; details depend on a person's circumstances and scholarly tradition.">Little children do not need to fast. Health and kindness come first.</p>
           <details><summary>Open this lesson</summary><div class="lesson-detail">
@@ -147,8 +161,8 @@
           </div></details>
         </article>
 
-        <article class="lesson-card" data-topic="practice">
-          <div class="lesson-top"><span class="lesson-number">08</span><span class="lesson-tag">Words we use</span></div>
+        <article class="lesson-card" data-topic="practice" data-lesson-id="dua">
+          <div class="lesson-top"><span class="lesson-number">09</span><span class="lesson-tag">Words we use</span></div>
           <h3>Dua: talking to God</h3>
           <p class="lesson-summary" data-young="Dua is asking God for help or saying thank you. You can use your own words." data-older="Dua is a personal prayer or request to God. Muslims can make dua in their own language." data-grown="Dua is personal supplication. Muslims may make dua in their own language and at many times of day.">Dua is asking God for help or saying thank you. You can use your own words.</p>
           <details><summary>Open this lesson</summary><div class="lesson-detail">
@@ -157,8 +171,8 @@
           </div></details>
         </article>
 
-        <article class="lesson-card" data-topic="practice">
-          <div class="lesson-top"><span class="lesson-number">09</span><span class="lesson-tag">Food and choices</span></div>
+        <article class="lesson-card" data-topic="practice" data-lesson-id="halal">
+          <div class="lesson-top"><span class="lesson-number">10</span><span class="lesson-tag">Food and choices</span></div>
           <h3>What does halal mean?</h3>
           <p class="lesson-summary" data-young="Halal means allowed in Islam. Food is one place you may hear the word." data-older="Halal means permitted in Islam. It can describe food and other choices." data-grown="Halal means permitted under Islamic teaching. It applies beyond food; interpretations and certification practices can differ.">Halal means allowed in Islam. Food is one place you may hear the word.</p>
           <details><summary>Open this lesson</summary><div class="lesson-detail">
@@ -167,8 +181,8 @@
           </div></details>
         </article>
 
-        <article class="lesson-card" data-topic="practice">
-          <div class="lesson-top"><span class="lesson-number">10</span><span class="lesson-tag">Giving</span></div>
+        <article class="lesson-card" data-topic="practice" data-lesson-id="giving">
+          <div class="lesson-top"><span class="lesson-number">11</span><span class="lesson-tag">Giving</span></div>
           <h3>Zakat and sadaqah</h3>
           <p class="lesson-summary" data-young="Muslims help people by giving. Some giving is required; some is a kind choice." data-older="Zakat is required giving for eligible Muslims. Sadaqah is voluntary charity and kindness." data-grown="Zakat is an obligatory form of giving for eligible Muslims who meet its conditions. Sadaqah is voluntary charity, which can include acts of kindness.">Muslims help people by giving. Some giving is required; some is a kind choice.</p>
           <details><summary>Open this lesson</summary><div class="lesson-detail">
@@ -178,8 +192,8 @@
           </div></details>
         </article>
 
-        <article class="lesson-card" data-topic="practice">
-          <div class="lesson-top"><span class="lesson-number">11</span><span class="lesson-tag">A place to gather</span></div>
+        <article class="lesson-card" data-topic="practice" data-lesson-id="mosque">
+          <div class="lesson-top"><span class="lesson-number">12</span><span class="lesson-tag">A place to gather</span></div>
           <h3>Inside a mosque</h3>
           <p class="lesson-summary" data-young="A mosque is a place where Muslims pray and meet. Every mosque can look different." data-older="Mosques are places of worship and community. They don't all have domes or minarets." data-grown="A mosque is a place for Muslim worship and often learning and community life. Architecture, facilities, and customs vary widely.">A mosque is a place where Muslims pray and meet. Every mosque can look different.</p>
           <details><summary>Open this lesson</summary><div class="lesson-detail">
@@ -190,8 +204,19 @@
           </div></details>
         </article>
 
-        <article class="lesson-card" data-topic="ramadan">
-          <div class="lesson-top"><span class="lesson-number">12</span><span class="lesson-tag">A celebration</span></div>
+        <article class="lesson-card" data-topic="neighbours" data-lesson-id="neighbours">
+          <div class="lesson-top"><span class="lesson-number">13</span><span class="lesson-tag">Care in Islam</span></div>
+          <h3>Being a good neighbour</h3>
+          <p class="lesson-summary" data-young="Muslims are taught to be kind to neighbours. Neighbours can believe different things." data-older="The Qur'an teaches kindness to neighbours and learning about different communities." data-grown="Qur'an 4:36 teaches care for neighbours; 49:13 frames human diversity as a way to know one another.">Muslims are taught to be kind to neighbours. Neighbours can believe different things.</p>
+          <details><summary>Open this lesson</summary><div class="lesson-detail">
+            <p>Islam teaches Muslims to care for neighbours. People can look after one another even when they do not share a faith or agree about everything.</p>
+            <div class="think-box"><strong>Try it:</strong> Ask if a neighbour would like to share a tradition. It is okay if they say no.</div>
+            <p class="source-line">Explore: <a href="https://quran.com/4/36" target="_blank" rel="noopener noreferrer">Qur'an 4:36</a></p>
+          </div></details>
+        </article>
+
+        <article class="lesson-card" data-topic="ramadan" data-lesson-id="eid">
+          <div class="lesson-top"><span class="lesson-number">14</span><span class="lesson-tag">A celebration</span></div>
           <h3>Eid al-Fitr</h3>
           <p class="lesson-summary" data-young="Eid al-Fitr is a happy celebration after Ramadan. Families celebrate in different ways." data-older="Eid al-Fitr marks the end of Ramadan. Prayer, visiting, food, and giving can be part of the day." data-grown="Eid al-Fitr begins the month after Ramadan. Customs vary by family, country, and community; many include prayer, visiting, gifts, and charity.">Eid al-Fitr is a happy celebration after Ramadan. Families celebrate in different ways.</p>
           <details><summary>Open this lesson</summary><div class="lesson-detail">
@@ -201,6 +226,82 @@
         </article>
       </div>
       <p class="filter-empty" id="filter-empty" hidden>No cards on this street yet. Choose another street to explore.</p>
+    </section>
+
+    <section class="stories-band" aria-labelledby="stories-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">Stories from the Qur'an</p>
+          <h2 id="stories-title">Meet a prophet or person in the story</h2>
+          <p>Choose one story. Read it at your level, then talk about the choice or feeling you noticed.</p>
+        </div>
+        <div class="story-tabs" role="tablist" aria-label="Qur'an story choices">
+          <button class="story-tab" type="button" role="tab" aria-selected="true" aria-controls="story-panel" data-story="yusuf">Yusuf</button>
+          <button class="story-tab" type="button" role="tab" aria-selected="false" aria-controls="story-panel" data-story="musa">Musa</button>
+          <button class="story-tab" type="button" role="tab" aria-selected="false" aria-controls="story-panel" data-story="maryam">Maryam and Isa</button>
+        </div>
+        <article class="story-panel" id="story-panel" role="tabpanel" tabindex="0">
+          <p class="eyebrow" id="story-reference">Qur'an 12:90–92</p>
+          <h3 id="story-heading">Yusuf chooses forgiveness</h3>
+          <p id="story-copy">Yusuf had faced painful and unfair moments. Years later, when his brothers admitted their mistake, Yusuf chose forgiveness. The Qur'an remembers his patience and care.</p>
+          <div class="think-box"><strong id="story-prompt-label">Talk together:</strong> <span id="story-prompt">What could forgiveness look like when someone has really hurt you? Is it ever okay to ask a grown-up for help first?</span></div>
+          <a id="story-source" href="https://quran.com/12/90-92" target="_blank" rel="noopener noreferrer">Read Qur'an 12:90–92</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="practice-labs wrap" aria-labelledby="labs-title">
+      <div class="section-heading">
+        <p class="eyebrow">Learn by trying</p>
+        <h2 id="labs-title">Three learning stations</h2>
+        <p>Move, match, and explore. These are learning activities, not a test of anyone's faith or practice.</p>
+      </div>
+      <div class="lab-grid">
+        <article class="lab-card" aria-labelledby="wudu-title">
+          <p class="lab-number">Station 1</p>
+          <h3 id="wudu-title">Put the wudu steps in order</h3>
+          <p>Arrange four actions named in Qur'an 5:6. Communities teach the full washing routine with some different details.</p>
+          <ol class="order-list" id="wudu-order-list" aria-label="Wudu actions to arrange"></ol>
+          <div class="lab-actions">
+            <button type="button" class="small-button" id="wudu-shuffle">Mix them up</button>
+            <button type="button" class="small-button green-button" id="wudu-check">Check my order</button>
+          </div>
+          <p class="lab-feedback" id="wudu-feedback" role="status"></p>
+          <p class="lab-source">Source: <a href="https://quran.com/5/6" target="_blank" rel="noopener noreferrer">Qur'an 5:6</a></p>
+        </article>
+
+        <article class="lab-card" aria-labelledby="salah-lab-title">
+          <p class="lab-number">Station 2</p>
+          <h3 id="salah-lab-title">Explore one prayer unit</h3>
+          <p>Tap a part to learn what happens in one common rak'ah. Details can vary; people learn prayer from trusted teachers and their community.</p>
+          <div class="salah-steps" role="tablist" aria-label="Parts of a prayer unit">
+            <button type="button" class="salah-step" role="tab" aria-selected="true" data-salah-step="stand">Stand</button>
+            <button type="button" class="salah-step" role="tab" aria-selected="false" data-salah-step="bow">Bow</button>
+            <button type="button" class="salah-step" role="tab" aria-selected="false" data-salah-step="rise">Rise</button>
+            <button type="button" class="salah-step" role="tab" aria-selected="false" data-salah-step="prostrate">Prostrate</button>
+            <button type="button" class="salah-step" role="tab" aria-selected="false" data-salah-step="prostrate-again">Sujud again</button>
+            <button type="button" class="salah-step" role="tab" aria-selected="false" data-salah-step="sit">Sit</button>
+          </div>
+          <div class="salah-panel" id="salah-panel" role="tabpanel" tabindex="0">
+            <h4 id="salah-step-title">Stand — qiyam</h4>
+            <p id="salah-step-copy">A person stands and recites words of prayer. Many Muslims recite Surah Al-Fatihah.</p>
+          </div>
+          <p class="lab-source">Explore: <a href="https://quran.com/1" target="_blank" rel="noopener noreferrer">Surah Al-Fatihah</a></p>
+        </article>
+
+        <article class="lab-card" aria-labelledby="match-title">
+          <p class="lab-number">Station 3</p>
+          <h3 id="match-title">Match the Five Pillars</h3>
+          <p>Pick a word, then pick its meaning. You can retry as often as you like.</p>
+          <div class="match-layout">
+            <div class="match-column"><p class="match-label" id="pillar-words-label">Pillar words</p><div id="pillar-words" class="match-buttons" role="group" aria-labelledby="pillar-words-label"></div></div>
+            <div class="match-column"><p class="match-label" id="pillar-meanings-label">Meanings</p><div id="pillar-meanings" class="match-buttons" role="group" aria-labelledby="pillar-meanings-label"></div></div>
+          </div>
+          <p class="lab-feedback" id="pillar-feedback" role="status">Choose one pillar word first.</p>
+          <button type="button" class="small-button" id="pillar-reset">Start again</button>
+          <p class="lab-source">Source: <a href="https://sunnah.com/bukhari:8" target="_blank" rel="noopener noreferrer">Sahih al-Bukhari 8</a></p>
+        </article>
+      </div>
     </section>
 
     <section class="challenge-band" aria-labelledby="challenge-title">
@@ -272,12 +373,12 @@
         <p>Say the word together, then see what it means. You can listen to the pronunciation from a grown-up or teacher.</p>
       </div>
       <div class="word-grid">
-        <button type="button" class="word-card" aria-expanded="false"><span class="word">Salah</span><span class="word-hint">Tap to reveal</span><span class="word-answer" hidden>Muslim daily prayer.</span></button>
-        <button type="button" class="word-card" aria-expanded="false"><span class="word">Wudu</span><span class="word-hint">Tap to reveal</span><span class="word-answer" hidden>Washing before prayer for many Muslims.</span></button>
-        <button type="button" class="word-card" aria-expanded="false"><span class="word">Sawm</span><span class="word-hint">Tap to reveal</span><span class="word-answer" hidden>Fasting, including the Ramadan fast.</span></button>
-        <button type="button" class="word-card" aria-expanded="false"><span class="word">Iftar</span><span class="word-hint">Tap to reveal</span><span class="word-answer" hidden>The evening meal that breaks a fast.</span></button>
-        <button type="button" class="word-card" aria-expanded="false"><span class="word">Suhoor</span><span class="word-hint">Tap to reveal</span><span class="word-answer" hidden>A meal before dawn for people who are fasting.</span></button>
-        <button type="button" class="word-card" aria-expanded="false"><span class="word">Dua</span><span class="word-hint">Tap to reveal</span><span class="word-answer" hidden>A personal prayer or request to God.</span></button>
+        <button type="button" class="word-card" aria-expanded="false"><span class="word">Salah</span><span class="word-arabic" lang="ar" dir="rtl">صلاة</span><span class="word-hint">Tap to reveal</span><span class="word-answer" hidden>Muslim daily prayer.</span></button>
+        <button type="button" class="word-card" aria-expanded="false"><span class="word">Wudu</span><span class="word-arabic" lang="ar" dir="rtl">وضوء</span><span class="word-hint">Tap to reveal</span><span class="word-answer" hidden>Washing before prayer for many Muslims.</span></button>
+        <button type="button" class="word-card" aria-expanded="false"><span class="word">Sawm</span><span class="word-arabic" lang="ar" dir="rtl">صوم</span><span class="word-hint">Tap to reveal</span><span class="word-answer" hidden>Fasting, including the Ramadan fast.</span></button>
+        <button type="button" class="word-card" aria-expanded="false"><span class="word">Iftar</span><span class="word-arabic" lang="ar" dir="rtl">إفطار</span><span class="word-hint">Tap to reveal</span><span class="word-answer" hidden>The evening meal that breaks a fast.</span></button>
+        <button type="button" class="word-card" aria-expanded="false"><span class="word">Suhoor</span><span class="word-arabic" lang="ar" dir="rtl">سحور</span><span class="word-hint">Tap to reveal</span><span class="word-answer" hidden>A meal before dawn for people who are fasting.</span></button>
+        <button type="button" class="word-card" aria-expanded="false"><span class="word">Dua</span><span class="word-arabic" lang="ar" dir="rtl">دعاء</span><span class="word-hint">Tap to reveal</span><span class="word-answer" hidden>A personal prayer or request to God.</span></button>
       </div>
     </section>
 
