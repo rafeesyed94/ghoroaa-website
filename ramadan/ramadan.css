@@ -1,0 +1,146 @@
+:root{color-scheme:light;--paper:#faf9f6;--ink:#151614;--green:#126049;--green-dark:#0d4737;--gold:#f6c84a;--orange:#ed8a52;--blue:#bedfe1;--mint:#e4f0df;--cream:#f5ecd8;--muted:#4e514d;--line:#d8d4ca;--shadow:6px 7px 0 var(--ink)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Arimo,"Hind Siliguri",Arial,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto}
+a{color:var(--green-dark);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+button{font:inherit;color:inherit}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #a34d00;outline-offset:3px}
+.wrap{width:min(1200px,calc(100% - 40px));margin-inline:auto}
+.skip-link{position:fixed;z-index:20;top:8px;left:8px;padding:10px 14px;background:#fff;color:#111;border:2px solid #111;border-radius:7px;transform:translateY(-160%)}
+.skip-link:focus{transform:translateY(0)}
+.masthead{height:78px;padding-inline:max(4vw,16px);display:flex;align-items:center;justify-content:space-between;border-bottom:3px solid var(--ink);background:var(--paper)}
+.brand{display:inline-flex;align-items:center}
+.brand img{display:block;width:auto;height:53px}
+.back-link{font:400 13px/1 "Bowlby One","Hind Siliguri",sans-serif;text-transform:uppercase;text-decoration:none;color:var(--ink);padding:12px 16px;border:2px solid var(--ink);border-radius:999px}
+.back-link:hover{background:var(--ink);color:var(--paper)}
+h1,h2,h3,.eyebrow,.lesson-tag,.lesson-number,.primary-button,.filter-button,.age-button,.access-button,.day-stop,.next-button,.outline-button,.footer-brand{font-family:"Bowlby One","Hind Siliguri",Impact,sans-serif;font-weight:400}
+h1,h2,h3{line-height:1.05;margin:0}
+h1,h2{text-transform:uppercase}
+h1{font-size:clamp(43px,6.5vw,82px);letter-spacing:-.025em}
+h1 span{display:block;color:var(--green)}
+h2{font-size:clamp(32px,4.4vw,54px)}
+h3{font-size:clamp(21px,2vw,26px)}
+p{margin:0 0 1em}
+.hero{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(300px,.94fr);gap:clamp(30px,6vw,84px);align-items:center;padding-block:clamp(48px,7vw,92px)}
+.eyebrow{font-size:12px;line-height:1.3;letter-spacing:.1em;text-transform:uppercase;color:var(--green);margin:0 0 12px}
+.spark{color:#bf6500;font-size:18px;margin-right:5px}
+.hero-lede{font-size:clamp(18px,2vw,22px);max-width:32em;margin:22px 0 16px}
+.welcome-note{border-left:5px solid var(--gold);padding:12px 15px;background:#fffdf8;max-width:40em;margin:0 0 24px}
+.primary-button,.next-button,.outline-button{display:inline-flex;align-items:center;justify-content:center;gap:13px;min-height:50px;padding:12px 20px;text-decoration:none;text-transform:uppercase;border:2.5px solid var(--ink);border-radius:8px;background:var(--green);color:#fff;box-shadow:3px 4px 0 var(--ink);cursor:pointer}
+.primary-button:hover,.next-button:hover{background:var(--green-dark);transform:translateY(-1px)}
+.hero-photo{margin:0;position:relative;background:var(--gold);border:3px solid var(--ink);padding:10px;border-radius:14px;box-shadow:var(--shadow);transform:rotate(1deg)}
+.hero-photo img{display:block;width:100%;aspect-ratio:1.35;object-fit:cover;border:2px solid var(--ink);border-radius:7px}
+.hero-photo figcaption{padding:12px 5px 4px;font-weight:700;font-size:14px;line-height:1.4}
+.audience-band{background:var(--ink);color:var(--paper);padding:14px 0}
+.audience-inner{display:flex;align-items:center;flex-wrap:wrap;gap:10px 16px}
+.audience-inner>p{font-weight:700;margin:0 5px 0 0}
+.age-switch{display:flex;gap:5px;border:1px solid #817e77;padding:4px;border-radius:999px}
+.age-button,.access-button{border:1.5px solid transparent;background:transparent;color:var(--paper);border-radius:999px;padding:8px 12px;cursor:pointer;font-size:12px}
+.age-button[aria-pressed=true]{background:var(--gold);color:var(--ink)}
+.access-button{margin-left:auto;border-color:#aaa49a}
+.access-button+ .access-button{margin-left:-8px}
+.access-button[aria-pressed=true]{background:#fff;color:#111}
+.start-section,.day-section,.words-section,.questions-section{padding-block:clamp(56px,8vw,100px)}
+.section-heading{max-width:760px;margin-bottom:28px}
+.section-heading>p:last-child{font-size:18px;color:var(--muted);margin:13px 0 0;max-width:44em}
+.filter-row{display:flex;flex-wrap:wrap;gap:9px;margin:24px 0}
+.filter-button{border:2px solid var(--ink);border-radius:999px;background:transparent;padding:9px 14px;text-transform:uppercase;font-size:12px;cursor:pointer}
+.filter-button[aria-pressed=true],.filter-button:hover{background:var(--ink);color:var(--paper)}
+.lesson-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.lesson-card{display:flex;flex-direction:column;border:2.5px solid var(--ink);border-radius:12px;background:#fffdf8;padding:19px;box-shadow:4px 5px 0 var(--ink)}
+.lesson-card[hidden]{display:none}
+.lesson-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:17px}
+.lesson-number{font-size:16px;color:var(--green)}
+.lesson-tag{font-size:10px;line-height:1.3;letter-spacing:.07em;text-transform:uppercase;border:1px solid #b8d2ba;background:var(--mint);padding:5px 8px;border-radius:999px}
+.lesson-card h3{margin:0 0 10px}
+.lesson-summary{color:var(--muted);margin-bottom:17px}
+.lesson-card details{margin-top:auto;border-top:1px solid var(--line);padding-top:12px}
+.lesson-card summary,.faq-list summary{font-family:"Bowlby One","Hind Siliguri",sans-serif;cursor:pointer;list-style:none}
+.lesson-card summary::-webkit-details-marker,.faq-list summary::-webkit-details-marker{display:none}
+.lesson-card summary:after,.faq-list summary:after{content:"+";float:right;font:700 21px/1 Arimo,sans-serif;color:var(--green)}
+.lesson-card details[open] summary:after,.faq-list details[open] summary:after{content:"−"}
+.lesson-detail{padding-top:13px}
+.lesson-detail p:last-child{margin-bottom:0}
+.think-box,.grownup-note{background:var(--mint);border-left:4px solid var(--green);padding:11px 13px;margin:14px 0;border-radius:0 7px 7px 0}
+.grownup-note{background:#fff1dc;border-left-color:#c86622}
+.source-line{font-size:13px}
+.pillar-list{padding-left:1.3em}
+.pillar-list li{padding-left:3px;margin-bottom:8px}
+.filter-empty{padding:20px;background:var(--cream);border:2px dashed var(--ink);border-radius:10px}
+.challenge-band{background:var(--green);color:#fff;padding-block:clamp(48px,7vw,82px);border-block:3px solid var(--ink)}
+.challenge-layout{display:grid;grid-template-columns:minmax(0,.82fr) minmax(320px,1.18fr);align-items:center;gap:clamp(24px,5vw,64px)}
+.challenge-band .eyebrow{color:#ffe17c}
+.challenge-intro{font-size:18px;max-width:28em;margin:16px 0 0;color:#f2f6ef}
+.quiz-card{background:#fffdf8;color:var(--ink);border:3px solid var(--ink);border-radius:13px;padding:clamp(20px,3vw,30px);box-shadow:7px 8px 0 #0a3428}
+.quiz-count{font:400 11px/1.3 "Bowlby One",sans-serif;color:var(--green);letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px}
+.quiz-card h3{font-size:clamp(20px,2.5vw,28px);margin-bottom:18px}
+.quiz-options,.remember-options{display:grid;gap:9px}
+.quiz-options button,.remember-options button{border:2px solid var(--ink);border-radius:8px;background:#fff;color:var(--ink);text-align:left;padding:11px 13px;cursor:pointer}
+.quiz-options button:hover:not(:disabled),.remember-options button:hover:not(:disabled){background:var(--cream)}
+.quiz-options button:disabled,.remember-options button:disabled{opacity:1;cursor:default}
+.quiz-options button.correct,.remember-options button.correct{background:#dcefd8;border-color:#276e45}
+.quiz-options button.needs-thought,.remember-options button.needs-thought{background:#fff0d5;border-color:#b26713}
+.quiz-feedback,.remember-feedback{min-height:1.5em;margin:14px 0 0;font-weight:700;color:var(--green-dark)}
+.next-button{min-height:43px;padding:9px 14px;font-size:12px;margin-top:8px}
+.day-layout{display:grid;grid-template-columns:minmax(230px,.7fr) minmax(0,1.3fr);gap:24px;align-items:stretch}
+.day-stops{display:grid;gap:9px}
+.day-stop{display:flex;align-items:center;gap:12px;border:2px solid var(--ink);background:#fffdf8;border-radius:9px;text-align:left;text-transform:uppercase;font-size:13px;padding:12px;cursor:pointer}
+.day-stop>span{display:grid;place-items:center;width:30px;height:30px;flex:none;border:2px solid var(--ink);border-radius:50%;background:var(--gold)}
+.day-stop[aria-selected=true]{background:var(--green);color:#fff}
+.day-stop[aria-selected=true]>span{background:#fff;color:var(--ink)}
+.day-panel{background:var(--blue);border:2.5px solid var(--ink);border-radius:13px;padding:clamp(20px,4vw,36px);position:relative;overflow:hidden;min-height:235px}
+.day-panel:after{content:"";position:absolute;right:-50px;bottom:-80px;width:190px;height:190px;border-radius:50%;background:#e8f1e3;opacity:.7}
+.day-panel>*{position:relative;z-index:1}
+.day-illustration{font-size:38px;display:block;margin-bottom:6px}
+.day-panel .eyebrow{margin-bottom:7px}
+.day-panel h3{font-size:clamp(26px,3vw,38px);margin-bottom:12px}
+.day-panel p:last-child{max-width:42em;margin-bottom:0}
+.neighbour-band{background:#e8f1e3;border-block:3px solid var(--ink);padding-block:clamp(54px,7vw,88px)}
+.neighbour-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.neighbour-grid article{background:#fffdf8;border:2px solid var(--ink);border-radius:10px;padding:17px;box-shadow:3px 4px 0 var(--ink)}
+.neighbour-icon{display:grid;place-items:center;width:37px;height:37px;border:2px solid var(--ink);border-radius:50%;background:var(--gold);font-size:20px;margin-bottom:12px}
+.neighbour-grid h3{font-size:19px;margin-bottom:8px}
+.neighbour-grid p{color:var(--muted);margin:0}
+.bridge-note{margin-top:22px;padding:17px 20px;background:#fff1d6;border:2px solid var(--ink);border-radius:10px}
+.word-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.word-card{min-height:100px;display:grid;align-content:center;gap:6px;text-align:left;border:2px solid var(--ink);border-radius:9px;padding:14px;background:#ffdc76;box-shadow:3px 4px 0 var(--ink);cursor:pointer}
+.word-card:nth-child(3n+2){background:#c5e2e2}
+.word-card:nth-child(3n){background:#dcebd8}
+.word-card .word{font:400 21px/1.2 "Bowlby One","Hind Siliguri",sans-serif}
+.word-card .word-hint{font-size:13px}
+.word-card .word-answer{font-weight:700}
+.remember-band{padding-block:clamp(48px,7vw,82px);background:var(--gold);border-block:3px solid var(--ink)}
+.remember-box{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(160px,.75fr);align-items:center;gap:30px;background:#fffdf8;border:3px solid var(--ink);border-radius:12px;padding:clamp(20px,4vw,38px);box-shadow:var(--shadow)}
+.remember-box h2{font-size:clamp(29px,4vw,45px);margin-bottom:12px}
+.remember-box>div:first-child>p:not(.eyebrow){font-weight:700;font-size:20px}
+.remember-art{min-height:175px;display:flex;align-items:center;justify-content:center;gap:10px;transform:rotate(-4deg)}
+.remember-art span{display:grid;place-items:center;width:72px;height:95px;border:2px solid var(--ink);border-radius:8px;background:#ffdf80;font:400 29px/1 "Bowlby One",sans-serif;box-shadow:3px 4px 0 var(--ink)}
+.remember-art span:nth-child(2){background:#c5e2e2;transform:translateY(-12px) rotate(5deg)}
+.outline-button{background:transparent;color:var(--ink);box-shadow:none;min-height:40px;padding:8px 13px;font-size:12px;margin-top:6px}
+.outline-button:hover{background:var(--ink);color:#fff}
+.faq-list{display:grid;gap:9px}
+.faq-list details{border:2px solid var(--ink);border-radius:8px;background:#fffdf8;padding:15px 17px}
+.faq-list summary{font-size:16px}
+.faq-list p{margin:13px 28px 0 0;color:var(--muted)}
+.sources{padding-block:20px 70px}
+.sources h2{margin-bottom:12px}
+.sources>p:not(.eyebrow){max-width:72em;color:var(--muted)}
+.sources ul{padding-left:22px;max-width:70em}
+.sources li{margin:7px 0}
+.review-note{border-left:5px solid var(--green);padding:12px 15px;background:var(--mint);margin-top:20px!important}
+.site-footer{background:var(--ink);color:var(--paper);padding:20px 0}
+.footer-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.footer-brand{font-size:16px;text-decoration:none;text-transform:uppercase}
+.footer-brand span{color:var(--gold)}
+.footer-row p{margin:0;font-size:13px;color:#ddd}
+.site-footer a{color:inherit}
+body.large-type{font-size:19px}
+body.large-type .lesson-card,body.large-type .quiz-card,body.large-type .day-panel,body.large-type .faq-list{font-size:1.08em}
+body.high-contrast{--paper:#fff;--ink:#000;--green:#07532c;--green-dark:#003e20;--muted:#252525;--blue:#c6ecff;--mint:#e1f6dc;--cream:#fff3bd}
+body.high-contrast .hero-photo,body.high-contrast .lesson-card,body.high-contrast .quiz-card,body.high-contrast .day-panel,body.high-contrast .neighbour-grid article,body.high-contrast .word-card,body.high-contrast .remember-box,body.high-contrast .faq-list details{border-width:3px}
+@media(max-width:900px){.lesson-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:1fr 0.9fr;gap:28px}.challenge-layout{grid-template-columns:1fr 1.2fr}}
+@media(max-width:680px){.wrap{width:min(100% - 30px,560px)}.masthead{height:68px}.brand img{height:45px}.back-link{font-size:11px;padding:10px 12px}.hero{grid-template-columns:1fr;padding-block:42px}.hero-photo{max-width:540px;width:94%;margin-inline:auto}.audience-inner{gap:9px}.audience-inner>p{width:100%}.access-button{margin-left:0}.access-button+.access-button{margin-left:0}.lesson-grid,.neighbour-grid{grid-template-columns:1fr}.challenge-layout{grid-template-columns:1fr}.day-layout{grid-template-columns:1fr}.day-stops{grid-template-columns:repeat(2,minmax(0,1fr))}.day-stop{font-size:11px}.word-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.remember-box{grid-template-columns:1fr}.remember-art{min-height:120px;order:-1}.remember-art span{width:58px;height:75px}.footer-row{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+@media print{.masthead,.age-switch,.access-button,.filter-row,.primary-button,.quiz-options,.next-button,.day-stops,.word-card,.remember-options,.outline-button,.site-footer{display:none!important}.hero,.start-section,.day-section,.neighbour-band,.words-section,.questions-section,.sources{padding-block:16px}.lesson-grid,.neighbour-grid,.word-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.lesson-card details{display:block}.lesson-card details>*{display:block}}
