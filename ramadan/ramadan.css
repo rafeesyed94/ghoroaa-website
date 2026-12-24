@@ -13,6 +13,9 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #a3
 .masthead{height:78px;padding-inline:max(4vw,16px);display:flex;align-items:center;justify-content:space-between;border-bottom:3px solid var(--ink);background:var(--paper)}
 .brand{display:inline-flex;align-items:center}
 .brand img{display:block;width:auto;height:53px}
+.mast-actions{display:flex;align-items:center;gap:9px}
+.language-button{font:700 14px/1 "Hind Siliguri",sans-serif;border:2px solid var(--ink);background:var(--gold);border-radius:999px;min-height:40px;padding:8px 14px;cursor:pointer}
+.language-button:hover{background:#fff}
 .back-link{font:400 13px/1 "Bowlby One","Hind Siliguri",sans-serif;text-transform:uppercase;text-decoration:none;color:var(--ink);padding:12px 16px;border:2px solid var(--ink);border-radius:999px}
 .back-link:hover{background:var(--ink);color:var(--paper)}
 h1,h2,h3,.eyebrow,.lesson-tag,.lesson-number,.primary-button,.filter-button,.age-button,.access-button,.day-stop,.next-button,.outline-button,.footer-brand{font-family:"Bowlby One","Hind Siliguri",Impact,sans-serif;font-weight:400}
@@ -69,6 +72,45 @@ p{margin:0 0 1em}
 .pillar-list{padding-left:1.3em}
 .pillar-list li{padding-left:3px;margin-bottom:8px}
 .filter-empty{padding:20px;background:var(--cream);border:2px dashed var(--ink);border-radius:10px}
+.stories-band{background:#e8f1e3;border-block:3px solid var(--ink);padding-block:clamp(50px,7vw,86px)}
+.story-tabs{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:13px}
+.story-tab{font:400 12px/1.2 "Bowlby One","Hind Siliguri",sans-serif;text-transform:uppercase;border:2px solid var(--ink);border-radius:999px;background:#fffdf8;padding:10px 15px;cursor:pointer}
+.story-tab[aria-selected=true],.story-tab:hover{background:var(--ink);color:#fff}
+.story-panel{background:#fffdf8;border:2.5px solid var(--ink);border-radius:12px;padding:clamp(20px,4vw,36px);box-shadow:5px 6px 0 var(--ink)}
+.story-panel h3{font-size:clamp(25px,3vw,37px);margin-bottom:12px}
+.story-panel>p:not(.eyebrow){font-size:18px;max-width:58em}
+.practice-labs{padding-block:clamp(55px,8vw,96px)}
+.lab-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.lab-card{display:flex;flex-direction:column;align-items:flex-start;border:2.5px solid var(--ink);border-radius:12px;background:#fffdf8;padding:19px;box-shadow:4px 5px 0 var(--ink)}
+.lab-number{font:400 11px/1.2 "Bowlby One",sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--green);margin:0 0 9px}
+.lab-card h3{font-size:clamp(19px,2.1vw,24px);margin-bottom:9px}
+.lab-card>p:not(.lab-number):not(.lab-feedback):not(.lab-source){color:var(--muted)}
+.order-list{list-style:none;padding:0;margin:6px 0 14px;width:100%;display:grid;gap:7px;counter-reset:step}
+.order-item{display:grid;grid-template-columns:30px 1fr auto auto;align-items:center;gap:7px;border:1.5px solid var(--ink);border-radius:7px;background:var(--cream);padding:7px}
+.order-item>span:first-child{display:grid;place-items:center;width:25px;height:25px;border:1.5px solid var(--ink);border-radius:50%;background:var(--gold);font:700 12px/1 Arimo,sans-serif}
+.move-button{min-height:31px;min-width:34px;border:1px solid var(--ink);border-radius:5px;background:#fff;cursor:pointer;font-weight:700}
+.move-button:disabled{opacity:.4;cursor:default}
+.lab-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}
+.small-button{font:400 10px/1.2 "Bowlby One","Hind Siliguri",sans-serif;text-transform:uppercase;border:1.7px solid var(--ink);border-radius:7px;background:#fff;padding:9px 10px;cursor:pointer}
+.small-button:hover{background:var(--cream)}
+.small-button.green-button{background:var(--green);color:#fff}
+.small-button.green-button:hover{background:var(--green-dark)}
+.lab-feedback{min-height:1.5em;font-size:14px;font-weight:700;color:var(--green-dark);margin:11px 0 4px}
+.lab-source{font-size:12px;margin:10px 0 0}
+.salah-steps{display:flex;flex-wrap:wrap;gap:6px;margin:5px 0 10px}
+.salah-step{font:400 10px/1.2 "Bowlby One","Hind Siliguri",sans-serif;border:1.5px solid var(--ink);border-radius:999px;background:#fff;padding:7px 9px;cursor:pointer;text-transform:uppercase}
+.salah-step[aria-selected=true]{background:var(--gold)}
+.salah-panel{width:100%;min-height:105px;border:1.5px solid var(--ink);border-radius:8px;background:var(--blue);padding:12px;margin-bottom:8px}
+.salah-panel h4{font:400 16px/1.2 "Bowlby One","Hind Siliguri",sans-serif;margin:0 0 7px}
+.salah-panel p{font-size:14px;margin:0}
+.match-layout{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%}
+.match-label{font:400 10px/1.2 "Bowlby One","Hind Siliguri",sans-serif;text-transform:uppercase;margin:0 0 6px}
+.match-buttons{display:grid;gap:6px}
+.match-button{min-height:36px;border:1.5px solid var(--ink);border-radius:6px;background:#fff;text-align:left;padding:7px;font-size:12px;cursor:pointer}
+.match-button[aria-pressed=true]{outline:3px solid #d48a18;background:#fff3ca}
+.match-button[data-matched=true]{background:#dcefd8;border-color:#276e45;cursor:default}
+.match-button:disabled{opacity:1}
+.word-arabic{font:400 22px/1.25 "Hind Siliguri",sans-serif;color:var(--green-dark)}
 .challenge-band{background:var(--green);color:#fff;padding-block:clamp(48px,7vw,82px);border-block:3px solid var(--ink)}
 .challenge-layout{display:grid;grid-template-columns:minmax(0,.82fr) minmax(320px,1.18fr);align-items:center;gap:clamp(24px,5vw,64px)}
 .challenge-band .eyebrow{color:#ffe17c}
@@ -140,7 +182,10 @@ body.large-type{font-size:19px}
 body.large-type .lesson-card,body.large-type .quiz-card,body.large-type .day-panel,body.large-type .faq-list{font-size:1.08em}
 body.high-contrast{--paper:#fff;--ink:#000;--green:#07532c;--green-dark:#003e20;--muted:#252525;--blue:#c6ecff;--mint:#e1f6dc;--cream:#fff3bd}
 body.high-contrast .hero-photo,body.high-contrast .lesson-card,body.high-contrast .quiz-card,body.high-contrast .day-panel,body.high-contrast .neighbour-grid article,body.high-contrast .word-card,body.high-contrast .remember-box,body.high-contrast .faq-list details{border-width:3px}
-@media(max-width:900px){.lesson-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:1fr 0.9fr;gap:28px}.challenge-layout{grid-template-columns:1fr 1.2fr}}
-@media(max-width:680px){.wrap{width:min(100% - 30px,560px)}.masthead{height:68px}.brand img{height:45px}.back-link{font-size:11px;padding:10px 12px}.hero{grid-template-columns:1fr;padding-block:42px}.hero-photo{max-width:540px;width:94%;margin-inline:auto}.audience-inner{gap:9px}.audience-inner>p{width:100%}.access-button{margin-left:0}.access-button+.access-button{margin-left:0}.lesson-grid,.neighbour-grid{grid-template-columns:1fr}.challenge-layout{grid-template-columns:1fr}.day-layout{grid-template-columns:1fr}.day-stops{grid-template-columns:repeat(2,minmax(0,1fr))}.day-stop{font-size:11px}.word-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.remember-box{grid-template-columns:1fr}.remember-art{min-height:120px;order:-1}.remember-art span{width:58px;height:75px}.footer-row{align-items:flex-start;flex-direction:column}}
+@media(max-width:900px){.lesson-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:1fr 0.9fr;gap:28px}.challenge-layout{grid-template-columns:1fr 1.2fr}.lab-grid{grid-template-columns:1fr 1fr}.lab-card:last-child{grid-column:1/-1}}
+@media(max-width:680px){.wrap{width:min(100% - 30px,560px)}.masthead{height:68px}.brand img{height:45px}.mast-actions{gap:6px}.language-button{font-size:12px;min-height:36px;padding:7px 10px}.back-link{font-size:10px;padding:9px 10px}.hero{grid-template-columns:1fr;padding-block:42px}.hero-photo{max-width:540px;width:94%;margin-inline:auto}.audience-inner{gap:9px}.audience-inner>p{width:100%}.access-button{margin-left:0}.access-button+.access-button{margin-left:0}.lesson-grid,.neighbour-grid,.lab-grid{grid-template-columns:1fr}.lab-card:last-child{grid-column:auto}.challenge-layout{grid-template-columns:1fr}.day-layout{grid-template-columns:1fr}.day-stops{grid-template-columns:repeat(2,minmax(0,1fr))}.day-stop{font-size:11px}.word-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.remember-box{grid-template-columns:1fr}.remember-art{min-height:120px;order:-1}.remember-art span{width:58px;height:75px}.footer-row{align-items:flex-start;flex-direction:column}}
+html:lang(bn){font-family:"Hind Siliguri",Arimo,Arial,sans-serif}
+html:lang(bn) body,html:lang(bn) button{font-family:"Hind Siliguri",Arimo,Arial,sans-serif}
+html:lang(bn) h1,html:lang(bn) h2,html:lang(bn) h3,html:lang(bn) .eyebrow,html:lang(bn) .lesson-tag,html:lang(bn) .lesson-number,html:lang(bn) .primary-button,html:lang(bn) .filter-button,html:lang(bn) .age-button,html:lang(bn) .access-button,html:lang(bn) .day-stop,html:lang(bn) .next-button,html:lang(bn) .outline-button,html:lang(bn) .footer-brand,html:lang(bn) .story-tab,html:lang(bn) .lab-number,html:lang(bn) .small-button,html:lang(bn) .match-label,html:lang(bn) .salah-step{font-family:"Hind Siliguri",Arimo,sans-serif;font-weight:700;letter-spacing:0;text-transform:none}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 @media print{.masthead,.age-switch,.access-button,.filter-row,.primary-button,.quiz-options,.next-button,.day-stops,.word-card,.remember-options,.outline-button,.site-footer{display:none!important}.hero,.start-section,.day-section,.neighbour-band,.words-section,.questions-section,.sources{padding-block:16px}.lesson-grid,.neighbour-grid,.word-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.lesson-card details{display:block}.lesson-card details>*{display:block}}
